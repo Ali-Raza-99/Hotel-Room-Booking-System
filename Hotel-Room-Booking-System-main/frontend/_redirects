@@ -1,0 +1,5 @@
+# Next.js SPA routing fallback
+/*    /index.html   200
+
+# API routing
+/api/*  :splat  200
